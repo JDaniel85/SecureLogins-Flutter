@@ -1,0 +1,84 @@
+{
+  "project_info": {
+    "project_number": "121415461703",
+    "project_id": "flutter-crud-a5a25",
+    "storage_bucket": "flutter-crud-a5a25.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:121415461703:android:d4c546c7a2e80fe61f7a62",
+        "android_client_info": {
+          "package_name": "com.example.flutter_crud"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "121415461703-e5nt7m48gqpfctjov3lf7s1nbnf5anlr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.flutter_crud",
+            "certificate_hash": "279fe76f11d4063f418da9a28b6c7128a23b66a9"
+          }
+        },
+        {
+          "client_id": "121415461703-mfh8opng2akfk4kjkv85i2fcisg9v24v.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBHmVdfsEfHRwKmnrXcfNq9zeRZ4ZY1zJs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "121415461703-mfh8opng2akfk4kjkv85i2fcisg9v24v.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:121415461703:android:5bde021c06b076cc1f7a62",
+        "android_client_info": {
+          "package_name": "com.example.secure_logins"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "121415461703-vfcd69l78c5m0jsi3vhiuo5os0oqmosm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.secure_logins",
+            "certificate_hash": "279fe76f11d4063f418da9a28b6c7128a23b66a9"
+          }
+        },
+        {
+          "client_id": "121415461703-mfh8opng2akfk4kjkv85i2fcisg9v24v.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBHmVdfsEfHRwKmnrXcfNq9zeRZ4ZY1zJs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "121415461703-mfh8opng2akfk4kjkv85i2fcisg9v24v.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
